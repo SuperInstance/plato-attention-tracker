@@ -5,7 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 license = "MIT"
 name = "plato-attention-tracker"
-version = "0.1.0"
+version = "0.1.1"
+readme = "README.md"
 description = "Attention as a first-class resource in PLATO"
 requires-python = ">=3.10"
 dependencies = ["requests>=2.28"]
@@ -16,3 +17,8 @@ dev = ["pytest", "pytest-mock"]
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["plato_attention*"]
+
+[project.urls]
+Homepage = "https://github.com/SuperInstance/plato-attention-tracker"
+Repository = "https://github.com/SuperInstance/plato-attention-tracker"
+Issues = "https://github.com/SuperInstance/plato-attention-tracker/issues"
